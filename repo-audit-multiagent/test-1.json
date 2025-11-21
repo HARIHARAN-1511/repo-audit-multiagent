@@ -1,0 +1,80 @@
+{
+  "metadata": {
+    "audit_date": "2025-11-21T23:20:38.663233",
+    "tool": "repo-audit-multiagent",
+    "version": "1.0.0"
+  },
+  "repository": "HARIHARAN-1511/mock-interview-sample",
+  "health_score": 40,
+  "issues": {
+    "syntax_issues": [],
+    "structure_issues": [
+      {
+        "category": "missing_directory",
+        "severity": "high",
+        "description": "No test directory found. Testing is crucial for code quality.",
+        "suggestion": "Create a tests/ or test/ directory and add unit tests."
+      },
+      {
+        "category": "sensitive_file",
+        "severity": "critical",
+        "description": "Sensitive file detected: jsconfig.json",
+        "path": "jsconfig.json",
+        "suggestion": "Move sensitive files to .gitignore and use environment variables."
+      },
+      {
+        "category": "binary_file",
+        "severity": "medium",
+        "description": "Binary file in repository: public/favicon.ico",
+        "path": "public/favicon.ico",
+        "suggestion": "Consider using Git LFS for large binary files or exclude from repository."
+      },
+      {
+        "category": "binary_file",
+        "severity": "medium",
+        "description": "Binary file in repository: public/file.svg",
+        "path": "public/file.svg",
+        "suggestion": "Consider using Git LFS for large binary files or exclude from repository."
+      },
+      {
+        "category": "binary_file",
+        "severity": "medium",
+        "description": "Binary file in repository: public/globe.svg",
+        "path": "public/globe.svg",
+        "suggestion": "Consider using Git LFS for large binary files or exclude from repository."
+      },
+      {
+        "category": "binary_file",
+        "severity": "medium",
+        "description": "Binary file in repository: public/next.svg",
+        "path": "public/next.svg",
+        "suggestion": "Consider using Git LFS for large binary files or exclude from repository."
+      },
+      {
+        "category": "binary_file",
+        "severity": "medium",
+        "description": "Binary file in repository: public/vercel.svg",
+        "path": "public/vercel.svg",
+        "suggestion": "Consider using Git LFS for large binary files or exclude from repository."
+      },
+      {
+        "category": "binary_file",
+        "severity": "medium",
+        "description": "Binary file in repository: public/window.svg",
+        "path": "public/window.svg",
+        "suggestion": "Consider using Git LFS for large binary files or exclude from repository."
+      }
+    ]
+  },
+  "recommendations": [],
+  "raw_summary": {
+    "total_files": 23,
+    "code_files": 8,
+    "health_score": 40,
+    "critical_issues": 1,
+    "high_issues": 1,
+    "medium_issues": 6,
+    "low_issues": 0,
+    "summary_text": "Repository analysis completed with health score 40/100. Found 8 total issues across 23 files."
+  }
+}
